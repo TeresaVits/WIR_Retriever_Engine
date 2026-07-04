@@ -1,35 +1,19 @@
 [project]
-name = "wir-retriever-engine"
+name = "wir-2026"
 version = "0.1.0"
-description = "WIR 2026 search engine for the CLEF LongEval-Sci ad-hoc scientific retrieval task"
+description = "Here is our Retrieval System for WIR 2026 based on our Multilingual Research goal"
 readme = "README.md"
-requires-python = ">=3.10"
-license = { file = "LICENSE" }
-
-# stack
+requires-python = ">=3.12"
 dependencies = [
-    "python-terrier",
-    "ir_datasets",
-    "ir_datasets_longeval",
-    "pandas",
-    "nltk",
-    "numpy",
-    "notebook",
-    "ipykernel",
-    "matplotlib",
-    "scipy",
-    # cross-lingual retrieval + learning-to-rank (notebook 06)
-    "langdetect",          # language audit of corpus / relevant docs
-    "transformers",        # MarianMT EN->ES query translation
-    "torch",               # backend for transformers (CPU build)
-    "sentencepiece",       # MarianMT tokenizer
-    "sacremoses",          # MarianMT detokenisation
-    "scikit-learn",        # LTR (sklearn rankers) + utilities
-    "xgboost",             # LambdaMART learned re-ranker
-    "lightgbm",            # alternative LambdaMART implementation
-    "sentence-transformers",  # multilingual dense re-ranker (notebook 07)
-    "scipy-stubs>=1.15.3.0",
+    "fast-langdetect>=1.0.1",
+    "ipykernel>=7.2.0",
+    "ir-datasets-longeval>=0.0.15",
+    "matplotlib>=3.11.0",
+    "nltk>=3.9.4",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pandas-stubs~=3.0.2",
+    "pyterrier[java]>=1.0.1",
+    "requests>=2.33.1",
+    "tqdm>=4.67.3",
 ]
-
-[tool.uv]
-package = false
