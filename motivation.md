@@ -120,5 +120,5 @@ qrels, and our own PyTerrier system.
 | Team member          | Contribution                                      |
 |----------------------|---------------------------------------------------|
 | Rafael Barros        | Final-Paper, Notebook 1: corpus-language-analysis |
-| Teresa Lacerda       | ...                                               |
+| Teresa Lacerda       | Notebook 4: llm-assessor-rq2                      |
 | Temiloluwa Sangobiyi | ...                                               |
